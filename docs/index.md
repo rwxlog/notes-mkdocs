@@ -39,4 +39,4 @@
 
 ---
 
-### 🌟 Visit the GitHub Repo  👉 [**rwxlog.github.io/mynotes**](https://github.com/rwxlog/notes-mkdocs/)
+### 🌟 Visit the GitHub Repo  👉 [**rwxlog.github.io/notes-mkdocs**](https://github.com/rwxlog/notes-mkdocs/)
